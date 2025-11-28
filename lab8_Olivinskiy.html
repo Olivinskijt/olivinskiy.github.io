@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тортики & Тістечка</title>
+    <link rel="stylesheet" href="lab8_Olivinskiy.css">
+</head>
+<body>
+
+    <input type="radio" name="filter" id="filter-all" checked hidden>
+    <input type="radio" name="filter" id="filter-pie" hidden>
+    <input type="radio" name="filter" id="filter-cake" hidden>
+    <input type="radio" name="filter" id="filter-cheese" hidden>
+    <input type="radio" name="filter" id="filter-pastry" hidden>
+    <input type="radio" name="filter" id="filter-roll" hidden>
+
+    <header class="main-header">
+        <h1>Тортики <span class="logo-icon">&</span> Тістечка</h1>
+    </header>
+
+    <div class="layout-container">
+        
+        <aside class="sidebar">
+            <div class="desktop-only calories-filter">
+                <h3>Калорії у порції</h3>
+                <input type="range" min="0" max="400">
+                <p>Від 0 до 400 кКал</p>
+            </div>
+
+            <div class="filters">
+                <label for="filter-pie" class="btn">Пиріг</label>
+                <label for="filter-pastry" class="btn">Тістечко</label>
+                <label for="filter-roll" class="btn">Рулет</label>
+                <label for="filter-cake" class="btn">Торт</label>
+                <label for="filter-cheese" class="btn">Сирник</label>
+                <label for="filter-all" class="btn reset">Скинути фільтр</label>
+            </div>
+        </aside>
+
+        <main class="gallery">
+            <article class="card category-pastry">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?q=80&w=400&h=300&fit=crop" alt="Мафін">
+                </div>
+                <div class="card-content">
+                    <span class="type">Тістечко:</span>
+                    <h2 class="title">Мафін</h2>
+                    <p class="calories desktop-only">Калорії у порції: 305 кКал</p>
+                </div>
+            </article>
+
+            <article class="card category-cake">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=400&h=300&fit=crop" alt="Смачний">
+                </div>
+                <div class="card-content">
+                    <span class="type">Торт:</span>
+                    <h2 class="title">Смачний</h2>
+                    <p class="calories desktop-only">Калорії у порції: 523 кКал</p>
+                </div>
+            </article>
+
+            <article class="card category-roll">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1509456592530-5d38e33f3fdd?q=80&w=400&h=300&fit=crop" alt="Святковий">
+                </div>
+                <div class="card-content">
+                    <span class="type">Рулет:</span>
+                    <h2 class="title">Святковий</h2>
+                    <p class="calories desktop-only">Калорії у порції: 380 кКал</p>
+                </div>
+            </article>
+
+             <article class="card category-cheese">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?q=80&w=400&h=300&fit=crop" alt="Три ягоди">
+                </div>
+                <div class="card-content">
+                    <span class="type">Сирник:</span>
+                    <h2 class="title">Три ягоди</h2>
+                    <p class="calories desktop-only">Калорії у порції: 450 кКал</p>
+                </div>
+            </article>
+
+            <article class="card category-pie">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1562007908-17c67e878c88?q=80&w=400&h=300&fit=crop" alt="Свято у бабусі">
+                </div>
+                <div class="card-content">
+                    <span class="type">Пиріг:</span>
+                    <h2 class="title">Свято у бабусі</h2>
+                    <p class="calories desktop-only">Калорії у порції: 298 кКал</p>
+                </div>
+            </article>
+
+            <article class="card category-cake">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1519340333755-56e9c1d04579?q=80&w=400&h=300&fit=crop" alt="Сметанковий">
+                </div>
+                <div class="card-content">
+                    <span class="type">Торт:</span>
+                    <h2 class="title">Сметанковий</h2>
+                    <p class="calories desktop-only">Калорії у порції: 265 кКал</p>
+                </div>
+            </article>
+        </main>
+
+    </div>
+
+
+</body>
+</html>
